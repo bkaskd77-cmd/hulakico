@@ -3,7 +3,7 @@
 # Only source folders are copied, so local .env files and data/ never enter the image.
 # Base images are pinned by digest; Dependabot proposes updates.
 
-FROM node:24.22.3-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS build
+FROM node:24.23.0-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS build
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
@@ -16,7 +16,7 @@ COPY next.config.ts tsconfig.json postcss.config.mjs eslint.config.mjs instrumen
 # Production values are mounted only for the build step and are not stored in a layer.
 RUN --mount=type=secret,id=env,target=/app/.env.production npm run build
 
-FROM node:24.22.3-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54
+FROM node:24.23.0-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
 # Pull Debian security fixes released after the base image was built.
 RUN apt-get update && apt-get upgrade -y --no-install-recommends && rm -rf /var/lib/apt/lists/*
 # The server runs `node server.js` only. Removing npm, npx, and corepack drops
