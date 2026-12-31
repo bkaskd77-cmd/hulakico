@@ -60,14 +60,14 @@ export async function openException(
     ).run(
       newId("evt"),
       shipmentId,
-      `On hold: ${trimmed}. Please contact Hulakico for more information so we can clear this hold.`,
+      `On hold: ${trimmed}. Please contact Hulakico Logistics for more information so we can clear this hold.`,
       now,
     );
 
     const notify = await logCustomerNotification({
       shipmentId,
       kind: "HOLD",
-      subject: "Hulakico shipment on hold",
+      subject: "Hulakico Logistics shipment on hold",
       body: `Reason: ${trimmed}`,
     });
     if ("error" in notify) {

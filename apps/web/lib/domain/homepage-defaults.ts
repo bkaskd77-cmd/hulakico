@@ -34,7 +34,7 @@ export const DEFAULT_HOMEPAGE: HomepageContent = {
   servicesEyebrow: "Services",
   servicesTitle: "Send it the way you need.",
   serviceImages: Object.fromEntries(SERVICE_PAGES.map((page) => [page.slug, page.image])),
-  featuresEyebrow: "Why Hulakico",
+  featuresEyebrow: "Why Hulakico Logistics",
   featuresTitle: "Shipping from Nepal, without the guesswork.",
   featuresIntro:
     "We book trusted partners such as DHL, FedEx, and national couriers, and stay with your parcel until it arrives.",

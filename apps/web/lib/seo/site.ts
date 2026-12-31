@@ -6,10 +6,10 @@ import { getPages } from "@/lib/data/pages-content";
 import { getServices } from "@/lib/data/services-content";
 
 export const SITE_ORIGIN = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://hulakico.com").replace(/\/$/, "");
-export const SITE_NAME = "HULAKICO LOGISTICS";
+export const SITE_NAME = "Hulakico Logistics";
 export const SITE_TAGLINE = `${SITE_NAME} · Courier & Cargo from Nepal to the World`;
 export const SITE_DESCRIPTION =
-  "HULAKICO LOGISTICS is a courier and cargo company in Thamel, Kathmandu. Send parcels and documents across Nepal and abroad, with the price before you book.";
+  "Hulakico Logistics is a courier and cargo company in Thamel, Kathmandu. Send parcels and documents across Nepal and abroad, with the price before you book.";
 
 const SHARE_IMAGE = { url: "/home/hero-handover.jpg", alt: "Courier handing a parcel at the door" };
 
@@ -75,10 +75,10 @@ export function siteMetadata(): Metadata {
   };
 }
 
-/** Every page title ends with the full company name; older titles that carry the short name are upgraded here. */
+/** Every page title ends with the full company name, unless it already contains it. */
 function brandTitle(title: string): string {
   if (title.includes(SITE_NAME)) return title;
-  return `${title.replace(/\s*·\s*Hulakico( Logistics)?$/i, "")} · ${SITE_NAME}`;
+  return `${title} · ${SITE_NAME}`;
 }
 
 /**

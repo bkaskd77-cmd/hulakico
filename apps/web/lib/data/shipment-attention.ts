@@ -63,7 +63,7 @@ export async function listAttentionItems(userId: string): Promise<AttentionItem[
         title: isInfo ? "Info requested" : "On hold",
         detail:
           (isInfo ? row.info_request_note : row.reason)?.trim() ||
-          "Hulakico needs your help to move this shipment.",
+          "Hulakico Logistics needs your help to move this shipment.",
         href,
         routeLabel: `${row.origin_city} → ${row.destination_city}`,
         awb: row.hulakico_awb,

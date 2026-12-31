@@ -106,7 +106,7 @@ export async function SiteFooter() {
 
       <div className="relative border-t border-[color-mix(in_srgb,var(--off-white)_10%,transparent)] px-6 py-5 sm:px-12">
         <div className="mx-auto flex max-w-6xl flex-col gap-1 text-xs text-[var(--off-white)]/65 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Hulakico · Kathmandu, Nepal</p>
+          <p>© {new Date().getFullYear()} Hulakico Logistics · Kathmandu, Nepal</p>
           <p className="text-right">
             crafted by{" "}
             <a

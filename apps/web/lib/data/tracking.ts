@@ -9,7 +9,7 @@ import type { PublicTrackingView } from "@/lib/data/tracking-types";
 export type { PublicTrackingView, TrackEvent } from "@/lib/data/tracking-types";
 
 const CONTACT_HINT =
-  "Please contact Hulakico for more information so we can clear this hold.";
+  "Please contact Hulakico Logistics for more information so we can clear this hold.";
 
 export async function getTrackingByToken(
   token: string,

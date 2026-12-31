@@ -9,8 +9,8 @@ import { pageMeta } from "@/lib/seo/site";
 
 export const metadata: Metadata = pageMeta(
   "/contact",
-  "Contact · Hulakico",
-  "Call, email, or visit Hulakico in Thamel, Kathmandu — or send us a message.",
+  "Contact",
+  "Call, email, or visit Hulakico Logistics in Thamel, Kathmandu — or send us a message.",
 );
 
 export const revalidate = 300;

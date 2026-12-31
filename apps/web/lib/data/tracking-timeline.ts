@@ -5,7 +5,7 @@ const STATUS_NOTE: Record<string, string> = {
   HANDOVER_PENDING: "Handed over to the partner — movement will show next.",
   IN_TRANSIT: "The shipment is on its way to the destination.",
   OUT_FOR_DELIVERY: "Out for delivery in the destination city.",
-  DELIVERED: "Delivered. Thank you for shipping with Hulakico.",
+  DELIVERED: "Delivered. Thank you for shipping with Hulakico Logistics.",
   EXCEPTION: "Shipment is on hold — action may be needed.",
   HOLD: "Shipment is on hold — action may be needed.",
 };
@@ -16,8 +16,8 @@ const NEXT_STEP: Record<string, string> = {
   IN_TRANSIT: "No action needed. We will update when it reaches your city.",
   OUT_FOR_DELIVERY: "Keep your phone nearby for the delivery attempt.",
   DELIVERED: "You can close this link or rebook from your account.",
-  EXCEPTION: "Reply below or contact Hulakico so we can clear the hold.",
-  HOLD: "Reply below or contact Hulakico so we can clear the hold.",
+  EXCEPTION: "Reply below or contact Hulakico Logistics so we can clear the hold.",
+  HOLD: "Reply below or contact Hulakico Logistics so we can clear the hold.",
 };
 
 export function noteFor(status: string): string {

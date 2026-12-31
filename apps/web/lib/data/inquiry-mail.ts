@@ -4,7 +4,7 @@ import { CONTACT_TOPICS, type ContactMessageInput } from "@/lib/domain/contact";
 
 // The sender must stay on the Resend-verified hulakico.com domain, so it does not
 // follow the editable contact email. Inquiries go to whatever inbox Admin saved.
-const DEFAULT_FROM = `Hulakico <${COMPANY_CONTACT.email}>`;
+const DEFAULT_FROM = `Hulakico Logistics <${COMPANY_CONTACT.email}>`;
 
 function topicLabel(value: string): string {
   return CONTACT_TOPICS.find((topic) => topic.value === value)?.label ?? value;
@@ -46,7 +46,7 @@ export async function sendInquiryEmail(
         from,
         to: [inbox],
         reply_to: input.email,
-        subject: oneLine(`Hulakico inquiry: ${topicLabel(input.topic)} — ${input.name}`),
+        subject: oneLine(`Hulakico Logistics inquiry: ${topicLabel(input.topic)} — ${input.name}`),
         text: lines.join("\n"),
       }),
     });

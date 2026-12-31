@@ -20,7 +20,7 @@ export type InfoPage = {
 export const INFO_GROUPS: InfoGroup[] = ["Company", "Support", "Legal"];
 
 export const COMPANY_CONTACT = {
-  name: "Hulakico",
+  name: "Hulakico Logistics",
   phones: [
     { label: "Mobile", display: "+977 985-1012358", href: "tel:+9779851012358" },
     { label: "Office", display: "+977-1-4517579", href: "tel:+97714517579" },
@@ -38,7 +38,7 @@ export const INFO_PAGES: InfoPage[] = [
     slug: "contact",
     group: "Company",
     title: "Contact",
-    intro: "Talk to the Hulakico team about bookings, a shipment on the way, business accounts, or partnerships.",
+    intro: "Talk to the Hulakico Logistics team about bookings, a shipment on the way, business accounts, or partnerships.",
     standalone: true,
     sections: [],
   },

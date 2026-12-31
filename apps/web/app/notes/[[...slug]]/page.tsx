@@ -17,10 +17,10 @@ export async function generateStaticParams(): Promise<NotesParams[]> {
 export async function generateMetadata({ params }: { params: Promise<NotesParams> }): Promise<Metadata> {
   const { slug } = await params;
   const key = slug?.[0];
-  if (!key) return pageMeta("/notes", "From the Kathmandu desk · Hulakico", "Notes on city runs, paperwork, pricing, and pickup.");
+  if (!key) return pageMeta("/notes", "Shipping guides from the Kathmandu desk", "Plain guides to sending parcels from Nepal: city deliveries, customs paperwork, pricing, and pickup.");
   const note = (await getPublishedNotes()).find((item) => item.slug === key);
-  if (!note) return { title: "Note not found · Hulakico", robots: { index: false } };
-  return pageMeta(`/notes/${note.slug}`, `${note.title} · Hulakico`, note.excerpt);
+  if (!note) return { title: "Note not found · Hulakico Logistics", robots: { index: false } };
+  return pageMeta(`/notes/${note.slug}`, note.title, note.excerpt);
 }
 
 function Shell({ children }: { children: React.ReactNode }) {

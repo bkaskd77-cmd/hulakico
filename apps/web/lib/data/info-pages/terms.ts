@@ -18,7 +18,7 @@ export const TERMS_PAGE: InfoPage = {
       "You are the exporter of the goods and must describe them truthfully, with their real value. The customs invoice you sign is your declaration.",
       "DAP: the receiver pays import duties and taxes. If the receiver refuses to pay, the parcel can be returned or destroyed at the destination, and the costs of that are yours.",
       "DDP: you pay duties and taxes. The amount we show is an estimate from the destination's published rates. If customs charge more or less, we bill or refund the difference.",
-      "Customs may inspect, delay, or seize goods. Hulakico is not responsible for those decisions.",
+      "Customs may inspect, delay, or seize goods. Hulakico Logistics is not responsible for those decisions.",
     ] },
     { heading: "4. What you must not send", body: [
       "Do not send items that the law of Nepal or the destination, or the partner's rules, forbid or restrict without the right permit (see Help & Support for common examples).",

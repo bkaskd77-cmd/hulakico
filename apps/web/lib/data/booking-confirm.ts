@@ -120,8 +120,8 @@ export async function confirmShipmentBooking(
     const notify = await logCustomerNotification({
       shipmentId,
       kind: "BOOKED",
-      subject: `Hulakico booking confirmed · ${hulakicoAwb}`,
-      body: `Your shipment is booked with ${option.carrier_name}. Hulakico AWB ${hulakicoAwb}. Track with your Hulakico link.`,
+      subject: `Hulakico Logistics booking confirmed · ${hulakicoAwb}`,
+      body: `Your shipment is booked with ${option.carrier_name}. Hulakico AWB ${hulakicoAwb}. Track with your tracking link.`,
     });
     if ("error" in notify) {
       console.error("[booking-confirm.ts:confirmShipmentBooking]", notify.error);

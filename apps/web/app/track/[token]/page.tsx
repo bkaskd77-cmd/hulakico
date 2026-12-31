@@ -13,7 +13,7 @@ import { getDeliveryProof, initials } from "@/lib/data/delivery-proof";
 
 export const runtime = "nodejs";
 // Tracking links are private to the sender and receiver: never in search results.
-export const metadata: Metadata = { title: "Track shipment · Hulakico", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Track shipment · Hulakico Logistics", robots: { index: false, follow: false } };
 
 
 export default async function PublicTrackPage({
@@ -43,7 +43,7 @@ export default async function PublicTrackPage({
       <div className="mx-auto w-full max-w-3xl px-4 py-8 sm:px-8 sm:py-10">
         <header className="flex flex-wrap items-end justify-between gap-3 border-b border-[color-mix(in_srgb,var(--off-white)_14%,transparent)] pb-5">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--teal)]">Hulakico</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--teal)]">Hulakico Logistics</p>
             <h1 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-[var(--off-white)]">
               Track shipment
             </h1>

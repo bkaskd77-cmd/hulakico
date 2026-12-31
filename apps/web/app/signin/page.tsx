@@ -70,7 +70,7 @@ export default function SigninPage() {
           </p>
         ) : (
           <p className="mt-2 text-sm text-[var(--muted)]">
-            Access your Hulakico shipments and bookings.
+            Access your Hulakico Logistics shipments and bookings.
           </p>
         )}
 

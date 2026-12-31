@@ -62,7 +62,7 @@ export function TransferPay({
       <div className="flex flex-wrap items-start gap-5">
         {details.qrImage ? (
           // eslint-disable-next-line @next/next/no-img-element -- uploaded Blob image, shown as-is
-          <img src={details.qrImage} alt="Hulakico payment QR code" className="h-40 w-40 rounded-md bg-white object-contain p-1" />
+          <img src={details.qrImage} alt="Hulakico Logistics payment QR code" className="h-40 w-40 rounded-md bg-white object-contain p-1" />
         ) : null}
         {details.accountNumber ? (
           <dl className="space-y-1 text-sm">

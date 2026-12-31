@@ -23,7 +23,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const page = (await getPages()).find((item) => item.slug === slug && !item.standalone);
-  return page ? pageMeta(`/${page.slug}`, `${page.title} · Hulakico`, page.intro) : {};
+  return page ? pageMeta(`/${page.slug}`, page.title, page.intro) : {};
 }
 
 /** Company, support, and legal pages from one content source. */
@@ -69,7 +69,7 @@ export default async function InfoPageView({
           </div>
         </article>
 
-        <nav aria-label="More from Hulakico" className="space-y-8 lg:sticky lg:top-8 lg:self-start">
+        <nav aria-label="More from Hulakico Logistics" className="space-y-8 lg:sticky lg:top-8 lg:self-start">
           {PAGE_GROUPS.map((group) => (
             <div key={group}>
               <p className="text-xs font-semibold uppercase tracking-wide text-[var(--gold)]">{group}</p>

@@ -126,7 +126,7 @@ export function HomeTaskHub({ bookHref, labels }: Props) {
         {tab === "book" ? (
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--teal)]">Start a shipment</p>
-            <p className="mt-2 text-sm text-[var(--muted)]">Draft → AI-ranked carriers → one Hulakico AWB.</p>
+            <p className="mt-2 text-sm text-[var(--muted)]">Enter the route and the box, see the price, then book.</p>
             <div className="mt-4 grid grid-cols-2 gap-2">
               {(["INDIVIDUAL", "BUSINESS"] as const).map((value) => (
                 <button key={value} type="button" onClick={() => setSegment(value)}

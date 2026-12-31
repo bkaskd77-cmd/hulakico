@@ -53,7 +53,7 @@ function topicLabel(value: string): string {
 }
 
 function replyHref(email: string): string {
-  return `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent("Re: Your Hulakico enquiry")}`;
+  return `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent("Re: Your Hulakico Logistics enquiry")}`;
 }
 
 export default async function AdminMessagesPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {

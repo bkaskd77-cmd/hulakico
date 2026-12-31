@@ -47,7 +47,7 @@ export async function requestExceptionInfo(
     const notify = await logCustomerNotification({
       shipmentId: exception.shipment_id,
       kind: "HOLD",
-      subject: "Hulakico — info needed for your shipment",
+      subject: "Hulakico Logistics — info needed for your shipment",
       body: `Our team asked: ${note}`,
     });
     if ("error" in notify) {

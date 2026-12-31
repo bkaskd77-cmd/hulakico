@@ -4,7 +4,7 @@ export const PRIVACY_PAGE: InfoPage = {
   slug: "privacy",
   group: "Legal",
   title: "Privacy Policy",
-  intro: "What information Hulakico collects, why, who we share it with, and how long we keep it.",
+  intro: "What information Hulakico Logistics collects, why, who we share it with, and how long we keep it.",
   updated: "October 26, 2026",
   sections: [
     { heading: "Who is responsible", body: [
@@ -21,7 +21,7 @@ export const PRIVACY_PAGE: InfoPage = {
     ] },
     { heading: "Who we share it with", body: [
       "Partner carriers and, through them, customs authorities: the details needed to carry and clear the parcel.",
-      "Service providers that run parts of Hulakico for us: database hosting (Turso), email (Resend), WhatsApp (Meta) and SMS gateways, address search (Geoapify), website protection (Cloudflare), and AI customs checks (Anthropic). The AI check receives only the goods descriptions, values, and destination country, never names, phones, or addresses.",
+      "Service providers that run parts of Hulakico Logistics for us: database hosting (Turso), email (Resend), WhatsApp (Meta) and SMS gateways, address search (Geoapify), website protection (Cloudflare), and AI customs checks (Anthropic). The AI check receives only the goods descriptions, values, and destination country, never names, phones, or addresses.",
       "Anyone who has a shipment's tracking link can see its status, route, and the receiver's initials, so share it only with people involved. We do not sell personal information.",
     ] },
     { heading: "How long we keep it", body: [

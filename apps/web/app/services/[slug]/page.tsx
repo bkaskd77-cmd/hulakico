@@ -21,7 +21,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const page = (await getServices()).find((item) => item.slug === slug);
-  return page ? pageMeta(`/services/${page.slug}`, `${page.title} · Hulakico`, page.summary, { image: page.image, imageAlt: page.title }) : {};
+  return page ? pageMeta(`/services/${page.slug}`, page.title, page.summary, { image: page.image, imageAlt: page.title }) : {};
 }
 
 const panelClass =

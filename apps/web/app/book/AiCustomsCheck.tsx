@@ -110,7 +110,7 @@ export function AiCustomsCheck({ shipmentId, currency, exportReason, lines, onAp
               );
             })}
           </ul>
-          <p className="mt-3 text-[10px] text-[var(--muted)]">AI advice, not a legal ruling. Hulakico staff review flagged items before pickup.</p>
+          <p className="mt-3 text-[10px] text-[var(--muted)]">AI advice, not a legal ruling. Hulakico Logistics staff review flagged items before pickup.</p>
         </div>
       ) : null}
     </section>

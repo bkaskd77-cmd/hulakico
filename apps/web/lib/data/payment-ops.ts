@@ -103,7 +103,7 @@ export async function markTransferPaid(
     const notify = await logCustomerNotification({
       shipmentId: pending.shipment_id,
       kind: "PAID",
-      subject: `Hulakico payment received · ${awb}`,
+      subject: `Hulakico Logistics payment received · ${awb}`,
       body:
         `We recorded your transfer of ${pending.currency} ` +
         `${pending.amount.toFixed(2)} for ${awb}. Note: ${trimmed}`,

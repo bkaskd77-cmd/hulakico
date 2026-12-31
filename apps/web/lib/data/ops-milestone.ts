@@ -101,7 +101,7 @@ export async function postOpsMilestone(
       const notify = await logCustomerNotification({
         shipmentId,
         kind: "DELIVERED",
-        subject: `Hulakico delivered · ${awb}`,
+        subject: `Hulakico Logistics delivered · ${awb}`,
         body: `${description} · ${location}`,
       });
       if ("error" in notify) console.error("[ops-milestone.ts:postOpsMilestone]", notify.error);

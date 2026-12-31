@@ -19,7 +19,7 @@ export function BookWizardHeader({
 
   return (
     <>
-      <p className="text-xs uppercase tracking-[0.2em] text-[var(--teal)]">Hulakico booking</p>
+      <p className="text-xs uppercase tracking-[0.2em] text-[var(--teal)]">Hulakico Logistics</p>
       <h1 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold text-[var(--off-white)]">
         Book a shipment
       </h1>

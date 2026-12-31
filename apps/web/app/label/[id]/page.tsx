@@ -9,7 +9,7 @@ import { readSessionToken } from "@/lib/http/session-cookie";
 import { readStaffSessionToken } from "@/lib/http/staff-session-cookie";
 
 export const runtime = "nodejs";
-export const metadata: Metadata = { title: "Parcel label · Hulakico", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Parcel label · Hulakico Logistics", robots: { index: false, follow: false } };
 
 /** Printable Hulakico parcel label for a booked shipment: the owner or staff. */
 export default async function LabelPage({ params }: { params: Promise<{ id: string }> }) {

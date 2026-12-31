@@ -7,7 +7,7 @@ import { resolveOpsAccess } from "@/lib/data/ops-guard";
 import { readStaffSessionToken } from "@/lib/http/staff-session-cookie";
 
 export const runtime = "nodejs";
-export const metadata: Metadata = { title: "Book a shipment · Hulakico", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Book a shipment · Hulakico Logistics", robots: { index: false, follow: false } };
 
 export default async function BookLayout({
   children,

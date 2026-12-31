@@ -39,7 +39,7 @@ export function TrackReplyForm({ trackingToken }: { trackingToken: string }) {
       <textarea
         value={reply}
         onChange={(event) => setReply(event.target.value)}
-        placeholder="Your reply to Hulakico ops"
+        placeholder="Your reply to Hulakico Logistics"
         required
         minLength={3}
         rows={3}

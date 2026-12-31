@@ -41,7 +41,7 @@ export function ContactForm() {
     return (
       <div className="hub-rank-item mt-6 rounded-md border border-[color-mix(in_srgb,var(--teal)_45%,transparent)] bg-[color-mix(in_srgb,var(--teal)_12%,transparent)] p-5">
         <p className="font-semibold text-[var(--off-white)]">Message received.</p>
-        <p className="mt-1 text-sm text-[var(--off-white)]/85">Thank you — the Hulakico team will get back to you by email.</p>
+        <p className="mt-1 text-sm text-[var(--off-white)]/85">Thank you — the Hulakico Logistics team will get back to you by email.</p>
         <button type="button" onClick={() => setSent(false)} className="mt-4 text-sm text-[var(--gold)] underline">
           Send another message
         </button>

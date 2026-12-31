@@ -13,7 +13,7 @@ export async function sendPasswordResetEmail(to: string, name: string, token: st
   const link = `${appUrl()}/reset-password?token=${encodeURIComponent(token)}`;
   return sendCustomerEmail({
     to,
-    subject: "Reset your Hulakico password",
+    subject: "Reset your Hulakico Logistics password",
     text: [greeting(name), "", "Someone asked to reset the password for your Hulakico account.", "", `Choose a new password: ${link}`, "", "The link works once and expires in 30 minutes. If you did not ask for this, ignore this email; your password stays the same.", "", "Hulakico Logistics"].join("\n"),
   });
 }
@@ -23,7 +23,7 @@ export async function sendVerifyEmail(to: string, name: string, token: string): 
   const link = `${appUrl()}/verify-email?token=${encodeURIComponent(token)}`;
   return sendCustomerEmail({
     to,
-    subject: "Confirm your email for Hulakico",
+    subject: "Confirm your email for Hulakico Logistics",
     text: [greeting(name), "", "Confirm this email address to start booking shipments with Hulakico.", "", `Confirm your email: ${link}`, "", "The link expires in 24 hours.", "", "Hulakico Logistics"].join("\n"),
   });
 }

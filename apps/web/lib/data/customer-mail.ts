@@ -1,7 +1,7 @@
 import { getCompanyContact } from "@/lib/data/company-contact-content";
 
 // Sent from the Resend-verified hulakico.com domain.
-const DEFAULT_FROM = "Hulakico <info@hulakico.com>";
+const DEFAULT_FROM = "Hulakico Logistics <info@hulakico.com>";
 const SEND_TIMEOUT_MS = 8000;
 
 /**
@@ -35,7 +35,7 @@ const NOTICE_COPY: Record<NoticeKind, { subject: string; lead: string; detail: b
     subject: "Delivered",
     lead: "Your shipment has been delivered.",
     detail: false,
-    next: "Thank you for shipping with Hulakico. If anything is not right, reply to this email and we will look into it.",
+    next: "Thank you for shipping with Hulakico Logistics. If anything is not right, reply to this email and we will look into it.",
   },
   CANCELLED: {
     subject: "Shipment cancelled",

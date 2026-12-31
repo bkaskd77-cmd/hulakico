@@ -61,7 +61,7 @@ export const DESK_NOTES: DeskNote[] = [
     excerpt: "The price is in NPR. Pickup, transit, and delivery stay on one tracking page.",
     image: "/home/service-domestic.jpg",
     kind: "story",
-    lead: "Hulakico gives you one tracking number (AWB), whichever partner carries the box. The city can change; the number does not.",
+    lead: "Hulakico Logistics gives you one tracking number (AWB), whichever partner carries the box. The city can change; the number does not.",
     sections: [
       { heading: "How the price is worked out", body: "Domestic prices are in NPR. We compare the weight on the scale with the volumetric weight (length × width × height in centimetres, divided by 6000) and charge the higher one. A light but bulky carton can cost more than a small heavy one." },
       { heading: "How you follow it", body: "After pickup, the same page shows the handover to the partner, the journey, and delivery. Holds and missing details appear there too, so nothing gets lost in a separate message." },
@@ -119,9 +119,9 @@ export const DESK_NOTES: DeskNote[] = [
     kind: "more",
     lead: "Cash on delivery cannot be added once the box is on its way. You choose it when you book. If the booking does not include it, the receiver is not asked to pay at the door.",
     sections: [
-      { heading: "When it is available", body: "Some domestic routes offer cash on delivery, and the price shows it before you confirm. The partner collects from the receiver, and Hulakico pays that amount back to you." },
+      { heading: "When it is available", body: "Some domestic routes offer cash on delivery, and the price shows it before you confirm. The partner collects from the receiver, and Hulakico Logistics pays that amount back to you." },
       { heading: "When it is not", body: "If you do not see it at booking, the shipment is prepaid. Asking the courier to collect cash on the day can get a box refused or held." },
     ],
-    points: ["Choose cash on delivery when you book.", "The money comes back to you through Hulakico.", "International shipments have no cash on delivery."],
+    points: ["Choose cash on delivery when you book.", "The money comes back to you through Hulakico Logistics.", "International shipments have no cash on delivery."],
   },
 ];

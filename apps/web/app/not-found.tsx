@@ -4,7 +4,7 @@ import { HomeTrackSection } from "@/app/home/HomeTrackSection";
 import { PublicHeader } from "@/app/home/PublicHeader";
 import { SiteFooter } from "@/app/home/SiteFooter";
 
-export const metadata: Metadata = { title: "Page not found · Hulakico", robots: { index: false, follow: true } };
+export const metadata: Metadata = { title: "Page not found · Hulakico Logistics", robots: { index: false, follow: true } };
 
 const LINKS = [
   { href: "/book", label: "Book a shipment", hint: "Domestic or international" },

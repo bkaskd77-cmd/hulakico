@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { confirmEmail } from "@/lib/data/email-verification";
 
-export const metadata: Metadata = { title: "Confirm your email", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Confirm your email · Hulakico Logistics", robots: { index: false, follow: false } };
 
 export default async function VerifyEmailPage({ searchParams }: { searchParams: Promise<{ token?: string | string[] }> }) {
   const { token } = await searchParams;

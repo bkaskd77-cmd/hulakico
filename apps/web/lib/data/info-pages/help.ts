@@ -10,7 +10,7 @@ export const HELP_PAGE: InfoPage = {
       "Create a free account and confirm your email, then choose Book a shipment. Enter the sender, the receiver, and the box (weight and size in centimetres). You see the price before you pay.",
     ] },
     { heading: "How do I pay?", body: [
-      "Pay by bank transfer or QR to the Hulakico account shown at payment, then type the transaction reference from your bank or wallet app. We confirm the payment before pickup and email you when it is received.",
+      "Pay by bank transfer or QR to the Hulakico Logistics account shown at payment, then type the transaction reference from your bank or wallet app. We confirm the payment before pickup and email you when it is received.",
       "On some domestic routes you can choose cash on delivery instead.",
     ] },
     { heading: "How is the price worked out?", body: [

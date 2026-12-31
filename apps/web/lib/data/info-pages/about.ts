@@ -3,7 +3,7 @@ import type { InfoPage } from "@/lib/data/info-pages";
 export const ABOUT_PAGE: InfoPage = {
   slug: "about",
   group: "Company",
-  title: "About Hulakico",
+  title: "About Hulakico Logistics",
   intro: "A courier and cargo desk in Thamel, Kathmandu. We book your parcel with the right partner, across Nepal and to the rest of the world.",
   sections: [
     { heading: "Who we are", body: [
