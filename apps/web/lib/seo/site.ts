@@ -6,10 +6,10 @@ import { getPages } from "@/lib/data/pages-content";
 import { getServices } from "@/lib/data/services-content";
 
 export const SITE_ORIGIN = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://hulakico.com").replace(/\/$/, "");
-export const SITE_NAME = "Hulakico Logistics";
-export const SITE_TAGLINE = "Hulakico Logistics — Moving Trust. Delivering More.";
+export const SITE_NAME = "HULAKICO LOGISTICS";
+export const SITE_TAGLINE = `${SITE_NAME} · Courier & Cargo from Nepal to the World`;
 export const SITE_DESCRIPTION =
-  "Courier and cargo from Kathmandu: parcels and documents across Nepal and abroad, with the price before you book, customs help, and one tracking page.";
+  "HULAKICO LOGISTICS is a courier and cargo company in Thamel, Kathmandu. Send parcels and documents across Nepal and abroad, with the price before you book.";
 
 const SHARE_IMAGE = { url: "/home/hero-handover.jpg", alt: "Courier handing a parcel at the door" };
 
@@ -56,7 +56,6 @@ export function siteMetadata(): Metadata {
     title: { default: SITE_TAGLINE, template: "%s" },
     description: SITE_DESCRIPTION,
     applicationName: SITE_NAME,
-    keywords: ["Hulakico", "Nepal courier", "Kathmandu shipping", "international cargo Nepal"],
     openGraph: {
       type: "website",
       locale: "en_NP",
@@ -76,17 +75,24 @@ export function siteMetadata(): Metadata {
   };
 }
 
+/** Every page title ends with the full company name; older titles that carry the short name are upgraded here. */
+function brandTitle(title: string): string {
+  if (title.includes(SITE_NAME)) return title;
+  return `${title.replace(/\s*·\s*Hulakico( Logistics)?$/i, "")} · ${SITE_NAME}`;
+}
+
 /**
  * Per-page metadata: its own canonical address and share card. Without this every page
  * inherits the homepage canonical and Google treats them all as copies of the homepage.
  */
 export function pageMeta(
   path: string,
-  title: string,
+  pageTitle: string,
   description?: string,
   options: { noIndex?: boolean; image?: string; imageAlt?: string } = {},
 ): Metadata {
   const url = siteUrl(path);
+  const title = brandTitle(pageTitle);
   const image = { url: options.image || SHARE_IMAGE.url, alt: options.imageAlt || SHARE_IMAGE.alt };
   return {
     title,
@@ -98,12 +104,16 @@ export function pageMeta(
   };
 }
 
+/** Who we are, for Google, Bing, and AI search: the company and the website, linked to each other. */
 export function organizationJsonLd(): string {
-  return JSON.stringify({
-    "@context": "https://schema.org",
+  const company = {
     "@type": "LocalBusiness",
+    "@id": `${SITE_ORIGIN}/#company`,
     name: SITE_NAME,
+    alternateName: "Hulakico",
+    description: SITE_DESCRIPTION,
     url: SITE_ORIGIN,
+    image: siteUrl(SHARE_IMAGE.url),
     email: "info@hulakico.com",
     telephone: "+9779851012358",
     address: {
@@ -112,5 +122,19 @@ export function organizationJsonLd(): string {
       addressLocality: "Kathmandu",
       addressCountry: "NP",
     },
-  });
+    openingHoursSpecification: [
+      { "@type": "OpeningHoursSpecification", dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "17:00" },
+      { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "09:00", closes: "15:00" },
+    ],
+    areaServed: { "@type": "Country", name: "Nepal" },
+  };
+  const website = {
+    "@type": "WebSite",
+    "@id": `${SITE_ORIGIN}/#website`,
+    name: SITE_NAME,
+    alternateName: ["Hulakico", "hulakico.com"],
+    url: siteUrl("/"),
+    publisher: { "@id": company["@id"] },
+  };
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": [company, website] });
 }

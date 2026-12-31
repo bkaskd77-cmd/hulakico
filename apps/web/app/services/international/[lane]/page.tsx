@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lane: str
   const slug = (await params).lane;
   const lanes = (await getLaneCopies()).map(asLane);
   const lane = lanes.find((item) => item.slug === slug);
-  return lane ? pageMeta(`/services/international/${lane.slug}`, `${lane.title} · Hulakico`, lane.summary, { image: lane.image, imageAlt: lane.title }) : {};
+  return lane ? pageMeta(`/services/international/${lane.slug}`, `Courier service: ${lane.title}`, lane.summary, { image: lane.image, imageAlt: lane.title }) : {};
 }
 
 /** One international destination: a full lane brief beside the quote desk. */

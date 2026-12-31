@@ -22,7 +22,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> {
   const slug = (await params).city;
   const city = (await getCityCopies()).map(asCity).find((item) => item.slug === slug);
-  return city ? pageMeta(`/services/domestic/${city.slug}`, `${city.title} · Hulakico`, city.summary, { image: city.image, imageAlt: city.title }) : {};
+  return city ? pageMeta(`/services/domestic/${city.slug}`, `Courier service: ${city.title}`, city.summary, { image: city.image, imageAlt: city.title }) : {};
 }
 
 /** One Nepal city: the same lane brief and desk used on international destinations. */
