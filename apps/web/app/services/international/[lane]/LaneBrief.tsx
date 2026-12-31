@@ -1,5 +1,6 @@
 import { getLaneCopy, type LaneCopy } from "@/lib/data/lane-content";
 import type { ShippingLane } from "@/lib/domain/international-lanes";
+import { routeHeading } from "@/lib/domain/route-heading";
 
 const prose = "whitespace-pre-wrap text-sm leading-relaxed text-[var(--off-white)]/85";
 
@@ -33,7 +34,7 @@ export async function LaneBrief({
     <div>
       <p className="text-xs font-semibold uppercase tracking-[0.28em] text-[var(--gold)]">{kicker}</p>
       <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl font-extrabold leading-tight text-[var(--off-white)] sm:text-5xl">
-        {lane.title}
+        {routeHeading(lane.title)}
       </h1>
       <div className="mt-6 flex items-center gap-3 text-sm font-semibold">
         <span className="rounded-full border border-[var(--gold)] px-3 py-1 text-[var(--gold)]">Kathmandu</span>

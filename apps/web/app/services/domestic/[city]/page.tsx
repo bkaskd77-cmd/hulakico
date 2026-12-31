@@ -9,6 +9,7 @@ import { LaneRail } from "@/app/services/international/[lane]/LaneRail";
 import { getCityCopies, getCityCopy } from "@/lib/data/city-content";
 import { DOMESTIC_CITIES } from "@/lib/domain/domestic-cities";
 import type { ShippingLane } from "@/lib/domain/international-lanes";
+import { routeDescription, routeHeading } from "@/lib/domain/route-heading";
 import { pageMeta } from "@/lib/seo/site";
 
 function asCity(copy: { slug: string; to: string; title: string; summary: string; image: string; defaultImage: string; transit: string; paperwork: string }): ShippingLane {
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ city: string }> }): Promise<Metadata> {
   const slug = (await params).city;
   const city = (await getCityCopies()).map(asCity).find((item) => item.slug === slug);
-  return city ? pageMeta(`/services/domestic/${city.slug}`, `Courier service: ${city.title}`, city.summary, { image: city.image, imageAlt: city.title }) : {};
+  return city ? pageMeta(`/services/domestic/${city.slug}`, routeHeading(city.title), routeDescription(city.title, city.summary), { image: city.image, imageAlt: city.title }) : {};
 }
 
 /** One Nepal city: the same lane brief and desk used on international destinations. */
